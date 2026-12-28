@@ -56,30 +56,12 @@ html,body{margin:0;padding:0}
 .k6{z-index:5;transform:translate(-83px,0) scale(0.55);opacity:0;animation-delay:-6s,-6s}.k6::after{opacity:0.7;animation-delay:-6s}
 .k7{z-index:7;transform:translate(-55px,0) scale(0.74);opacity:1;animation-delay:-3s,-3s}.k7::after{opacity:0.34;animation-delay:-3s}
 
-/* partneri */
-.pa{position:absolute;left:0px;right:0px;top:0px;bottom:0px;opacity:0;display:flex;flex-direction:column;justify-content:space-between}
-.pa span{display:flex;align-items:center;justify-content:center}
+/* partneri: jedna oznaka i mreža logotipa */
+.pa{position:absolute;left:0px;right:0px;top:0px;opacity:0}
+.pa small{display:block;height:12px;margin-bottom:20px;text-align:center;font-size:10px;line-height:12px;text-transform:uppercase;letter-spacing:.06em;color:rgba(255,244,234,.72)}
+.rd{display:flex;justify-content:center}
+.rd span{display:flex;align-items:center;justify-content:center}
 .lg{display:block;flex:none;overflow:visible}
-.pa small{font-size:9px;line-height:1.3;text-transform:uppercase;letter-spacing:.04em;color:rgba(255,244,234,.72)}
-.pt{text-align:center}
-.gr{display:grid;grid-template-columns:1fr 1fr;gap:16px 10px}
-.gr span{height:32px}
-.crta{height:1px;background:linear-gradient(90deg,rgba(233,181,32,0),rgba(233,181,32,.55) 15%,rgba(233,181,32,.55) 85%,rgba(233,181,32,0))}
-.kt{display:flex;flex-direction:column;gap:12px}
-.kat{display:grid;grid-template-columns:76px 1fr;align-items:center;gap:16px}
-.kat small{text-align:right}
-.kat span{justify-content:flex-start;min-height:36px}
-.mp .kt{gap:4px}.mp .gr{gap:10px}.mp .gr span{height:28px}
-.hp .kt{gap:16px}.hp .gr{gap:20px 10px}
-.wall .pa{bottom:auto;height:420px}
-.wall .gr{grid-template-columns:1fr;gap:16px}
-.wall .gr span{height:30px}
-.wall .kat{grid-template-columns:64px 1fr;gap:12px}
-.tri .kt{flex-direction:row;justify-content:space-between;gap:0}
-.tri .kat{display:block}
-.tri .kat small{display:block;text-align:center;font-size:8px}
-.tri .kat span{justify-content:center;height:46px}
-.tri .gr{gap:8px}
 .tri .datum{position:absolute;left:0;right:0;top:211px;text-align:center;animation:glavna 18s infinite}
 
 /* izmjena scena, 18 s; uvijek dok karusel miruje */
@@ -93,13 +75,6 @@ html,body{margin:0;padding:0}
 @keyframes tisina{0%{opacity:.15}5%,70%{opacity:1}73.4%,100%{opacity:.15}}
 @keyframes prva{0%{opacity:0}4%,30%{opacity:1}33.3%,100%{opacity:0}}
 @keyframes druga{0%,33.3%{opacity:0}37%,70%{opacity:1}73.4%,100%{opacity:0}}
-.wall .pa{height:424px}
-.wall .gr{gap:12px}
-.wall .gr span{height:28px}
-.wall .kt{gap:16px}
-.wall .kat{display:block}
-.wall .kat small{display:block;text-align:center;margin-bottom:7px}
-.wall .kat span{justify-content:center;min-height:0}
 @media (prefers-reduced-motion:reduce){#zs *,#zs *::after{animation:none!important}}
 </style>
 </head>
